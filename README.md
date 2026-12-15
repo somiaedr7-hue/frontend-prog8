@@ -1,2 +1,2 @@
-# frontend-prog8
-Modern and responsive landing page built with semantic HTML, CSS, and JavaScript. Designed to showcase services, projects, and contact details with a clean user interface.
+somia-Web-diploma
+Computer Science Student & Software Developer 💻 | Passionate about building scalable, clean, and efficient solutions | Open to internships & collaborative project
