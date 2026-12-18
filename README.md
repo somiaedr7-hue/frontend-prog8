@@ -1,41 +1,48 @@
-# Personal Portfolio Website
+<div align="center">
 
-A modern, responsive personal portfolio and landing page built with semantic HTML, CSS, and JavaScript. Designed to showcase services, projects, and contact details with a clean and user-friendly interface.
+# 🚀 Web Development Diploma — Namaa Academy
 
-## ✨ Features
+**HTML5 • CSS3 • JavaScript (ES6+) • React**
 
-- *Responsive Design:* Fully adaptable layout across desktop, tablet, and mobile screens.
-- *Clean UI/UX:* Minimalist and modern interface focused on readability and smooth navigation.
-- *Project Showcase:* Dedicated section to highlight featured work and technical skills.
-- *Contact Section:* Easy-to-use contact details and links for quick communication.
+A comprehensive repository documenting my learning journey, session codes, exercises, and practical projects throughout the Frontend Web Development Diploma.
 
-## 🛠️ Technologies Used
+<br>
 
-- *HTML5:* Semantic structure for better accessibility and SEO.
-- *CSS3:* Custom styling, Flexbox/Grid layouts, and smooth transitions.
-- *JavaScript (ES6+):* Interactive elements and dynamic functionality.
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
-## 🚀 Getting Started
+</div>
 
-To run this project locally on your machine:
+---
 
-1. *Clone the repository:*
- ```  bash
-   git clone https://github.com
-```
-   
+## 📌 About the Repository
 
-2. *Navigate to the project folder:*
-  ``` bash
-   cd frontend-prog8
-   ```
+This repository serves as a complete practical log of my learning journey in the **Frontend Web Development Diploma** offered by **Namaa Academy**. It brings together all code examples written during live sessions, hands-on assignments, and real-world projects—organized chronologically so I can easily review concepts and track my technical growth step by step.
 
-3. *Open the project:*
-   Simply open the index.html file in your preferred web browser.
+> 💡 **Goal:** Document my learning progress, build a structured personal coding reference, and showcase practical skills in modern web development.
 
-## 📬 Contact
+---
 
-*Somia* – Computer Science Student & Software Developer  
-Open to internships & collaborative projects.
+## 📚 Diploma Curriculum & Skills
 
-- *GitHub:* [@somiaedr7-hue](https://github.com)
+| Module | Topics Covered | Level |
+| :--- | :--- | :--- |
+| **HTML5** | Semantic page structure, accessible forms, tables, and multimedia elements | Beginner |
+| **CSS3** | Modern styling, Responsive Design, Flexbox, CSS Grid, and smooth animations | Beginner – Intermediate |
+| **JavaScript (ES6+)** | DOM manipulation, events, functions, arrays, objects, async programming, and Fetch API | Intermediate |
+| **React** | Building single-page applications, Components, Props, State management, Hooks, and Routing | Intermediate – Advanced |
+
+---
+
+## 📂 Repository Structure
+
+```text
+frontend-prog8/
+├── 01-HTML5/          # Semantic tags, forms, and basic page layouts
+├── 02-CSS3/           # Styling exercises, Flexbox, and Grid templates
+├── 03-JavaScript/     # Interactive scripts, DOM tasks, and API practice
+├── 04-React/          # Component-based web applications
+└── README.md          # Project documentation
