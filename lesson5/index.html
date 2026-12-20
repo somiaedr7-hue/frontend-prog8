@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lesson 5 | HTML5 Forms</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background-color: #f4f7f9;
+      color: #333;
+      max-width: 600px;
+      margin: 30px auto;
+      padding: 20px;
+    }
+    header { text-align: center; margin-bottom: 20px; }
+    form {
+      background: #fff;
+      padding: 25px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    }
+    fieldset {
+      border: 1px solid #cbd5e1;
+      border-radius: 8px;
+      padding: 15px;
+      margin-bottom: 20px;
+    }
+    legend { font-weight: bold; color: #0284c7; padding: 0 8px; }
+    .form-group { margin-bottom: 14px; }
+    label { display: block; margin-bottom: 5px; font-weight: 600; font-size: 14px; }
+    .checkbox-group label { display: inline; margin-left: 6px; }
+    input[type="text"], input[type="email"], input[type="password"],
+    input[type="number"], input[type="date"], input[type="datetime-local"],
+    input[type="search"], input[type="file"] {
+      width: 100%;
+      padding: 10px;
+      border: 1px solid #cbd5e1;
+      border-radius: 6px;
+      box-sizing: border-box;
+    }
+    input[type="image"] { border-radius: 50%; border: 2px solid #0284c7; }
+    .buttons { display: flex; gap: 10px; margin-top: 15px; }
+    button {
+      flex: 1;
+      padding: 12px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    button[type="submit"] { background: #0284c7; color: #fff; }
+    button[type="reset"] { background: #e2e8f0; color: #334155; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>HTML5 Forms Practice</h1>
+    <p>Exploring different input types and form controls.</p>
+  </header>
+
+  <main>
+    <form action="#" method="post">
+      <fieldset>
+        <legend>Basic Information</legend>
+        <div class="form-group">
+          <label for="user-name">Full Name:</label>
+          <input type="text" id="user-name" name="username" placeholder="Enter your name" autofocus required>
+        </div>
+        <div class="form-group">
+          <label for="user-email">Email Address:</label>
+          <input type="email" id="user-email" name="email" placeholder="name@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="user-pass">Password:</label>
+          <input type="password" id="user-pass" name="password" placeholder="Enter password" required>
+        </div>
+        <div class="form-group">
+          <label for="user-age">Age / Number:</label>
+          <input type="number" id="user-age" name="age" min="1" max="120" placeholder="20">
+        </div>
+        <div class="form-group checkbox-group">
+          <input type="checkbox" id="gender-male" name="gender" value="male">
+          <label for="gender-male">Male</label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Date &amp; Time Inputs</legend>
+        <div class="form-group">
+          <label for="birth-date">Date:</label>
+          <input type="date" id="birth-date" name="date">
+        </div>
+        <div class="form-group">
+          <label for="meeting-time">Date &amp; Time (Local):</label>
+          <input type="datetime-local" id="meeting-time" name="datetime_local">
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Media, Colors &amp; Controls</legend>
+        <div class="form-group">
+          <label for="fav-color">Favorite Color:</label>
+          <input type="color" id="fav-color" name="color" value="#0284c7">
+        </div>
+        <div class="form-group">
+          <label for="upload-file">Upload File:</label>
+          <input type="file" id="upload-file" name="file">
+        </div>
+        <div class="form-group">
+          <label for="volume-range">Range Level:</label>
+          <input type="range" id="volume-range" name="range" min="0" max="100">
+        </div>
+        <div class="form-group">
+          <label for="site-search">Search:</label>
+          <input type="search" id="site-search" name="q" placeholder="Search about anything you want">
+        </div>
+      </fieldset>
+
+      <div class="form-group" style="text-align: center;">
+        <label>Submit using Image Button:</label>
+        <input type="image" src="https://githubusercontent.com" alt="Submit Form" width="100" height="100">
+      </div>
+
+      <div class="buttons">
+        <button type="submit">Submit Form</button>
+        <button type="reset">Reset</button>
+      </div>
+    </form>
+  </main>
+
+</body>
+</html>
